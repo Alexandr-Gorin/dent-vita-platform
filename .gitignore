@@ -1,0 +1,12 @@
+# Local credentials and workspace data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.obsidian/
+private/
+research-raw/
+patient-data/
+logs/
+.DS_Store
